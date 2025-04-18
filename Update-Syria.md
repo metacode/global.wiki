@@ -7,3 +7,4 @@ New articles that will be added to our __File: Syria in Transition__ <https://me
 
 -  Future of the IDF: Nagel Commission issues report on transforming military
 Its mandate did not include anything relating to probing the Oct. 7 failure, rather only a forward-looking view to preparing the IDF for the future <https://www.jpost.com/author/yonah-jeremy-bob> By Jonah Jeremy Bob - Jan 6, 2025
+>  Out of the 130 page report, all but around 20 pages are being made public.
