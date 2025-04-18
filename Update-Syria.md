@@ -8,3 +8,9 @@ New articles that will be added to our __File: Syria in Transition__ <https://me
 -  Future of the IDF: Nagel Commission issues report on transforming military
 Its mandate did not include anything relating to probing the Oct. 7 failure, rather only a forward-looking view to preparing the IDF for the future <https://www.jpost.com/author/yonah-jeremy-bob> By Jonah Jeremy Bob - Jan 6, 2025
 >  Out of the 130 page report, all but around 20 pages are being made public.
+
+-   The battle between ‘Greater Israel’ and "Neo-Ottomanism" in Syria: As Israel escalates its warnings about Turkiye’s hegemonic ambitions and military influence in Syria, a once-strategic partnership is unraveling into a deep rivalry that could reshape the region <https://thecradle.co/articles/the-battle-between-greater-israel-and-neo-ottomanism-in-syria> by Mohamad Hasan Sweidan - The Cradle - Mar 20, 2025
+ 
+
+
+
