@@ -2,6 +2,7 @@
 
 New articles that will be added to our __File: Syria in Transition__ <https://metagora.blogspot.com/2025/01/file-syria-in-transition.html> page:
 
--  Potential of the Turkish Threat – Direct and Indirect – to Israel; A Situation Assessment <https://israel-alma.org/potential-of-the-turkish-threat-direct-and-indirect-to-israel-a-situation-assessment/> 
+-  Potential of the Turkish Threat – Direct and Indirect – to Israel; A Situation Assessment <https://israel-alma.org/potential-of-the-turkish-threat-direct-and-indirect-to-israel-a-situation-assessment/> by Yaakov Lappin - Feb 11, 2025
+> However, in recent years, a significant change has taken place in the regional environment: Turkey’s military capability – especially in the fields of missiles and UAVs – is on the rise. In parallel, a new horizon of influence, both direct and through proxies, has opened for Turkey in Syria following the collapse of the Assad regime and the removal of the Iranian – Shiite rival axis from Syria.
 
 
