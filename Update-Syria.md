@@ -2,9 +2,9 @@
 
 The Abraham Peace Corridor: A strategic path to Middle East stability, cooperation - The Abraham Peace Corridor would enhance regional and global security and peace through trade and commerce, all within the framework of the Abraham Accords <https://www.jpost.com/opinion/article-848298> Opinion piece by Veysi Dag - Apr 1, 2025 - Archive <https://archive.ph/Loq3o>
 
+Türkiye denounces Tel Aviv’s plans to create the “Great Israel” ... in the Middle East, when it perpetrates an extermination of the population in the Gaza Strip and attacks Lebanon and Syria  <https://www.plenglish.com/news/2024/10/21/turkiye-denounces-tel-avivs-plans-to-create-the-great-israel/> Prensa Latina - Oct 21, 2024 - Archive <https://archive.ph/hXMZc>
 
-
-
+Syrian Power Struggle: Turkiye and ‘Israel’ Clash Over 'David's Corridor' Plan <https://www.alestiklal.net/en/article/syrian-power-struggle-turkiye-and-israel-clash-over-david-s-corridor-plan> Al-Estiklal Newspaper - 
 
 
 ------
