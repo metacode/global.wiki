@@ -1,5 +1,8 @@
 # Syria Update
 
+Israel pursues political, military goals by building divisive corridors in Gaza: Palestinians say corridors deepen Israeli occupation, change historical nature of Gaza Strip <https://www.aa.com.tr/en/middle-east/israel-pursues-political-military-goals-by-building-divisive-corridors-in-gaza/3332743> by Husnu Nedim - Anadolou - Sep 17, 2024 - Archive <https://archive.ph/HwTmE>
+
+This is the (dis) disambiguation page ?
 
 
 Türkiye denounces Tel Aviv’s plans to create the “Great Israel” ... in the Middle East, when it perpetrates an extermination of the population in the Gaza Strip and attacks Lebanon and Syria  <https://www.plenglish.com/news/2024/10/21/turkiye-denounces-tel-avivs-plans-to-create-the-great-israel/> Prensa Latina - Oct 21, 2024 - Archive <https://archive.ph/hXMZc>
