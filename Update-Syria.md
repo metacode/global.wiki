@@ -6,6 +6,8 @@ Türkiye denounces Tel Aviv’s plans to create the “Great Israel” ... in th
 
 Syrian Power Struggle: Turkiye and ‘Israel’ Clash Over 'David's Corridor' Plan <https://www.alestiklal.net/en/article/syrian-power-struggle-turkiye-and-israel-clash-over-david-s-corridor-plan> Al-Estiklal Newspaper - Jan 2025 - Archive <https://archive.ph/TtUf8>
 
+Partition of Syria, the 'David Corridor'… What’s Really at Stake? <https://thisisbeirut.com.lb/articles/1309527/partition-of-syria-the-david-corridor-whats-really-at-stake> by  Élie-Joe Kamel - This is Beirut - Mar 4, 2025 - Archive <
+
 
 ------
 
