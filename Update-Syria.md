@@ -1,6 +1,14 @@
 # Syria Update
 
-New articles that will be added to our __File: Syria in Transition__ <https://metagora.blogspot.com/2025/01/file-syria-in-transition.html> page:
+New articles that will be added to our __File: Syria in Transition__ <https://metagora.blogspot.com/2025/01/file-syria-in-transition.html> page.
+
+
+<p><a title="Ermanarich, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Syrian_Civil_War_map.svg"><img width="512" alt="Syrian Civil War map. This map cites https://syria.liveuamap.com/ Do not modify it without citing any sources." src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Syrian_Civil_War_map.svg/512px-Syrian_Civil_War_map.svg.png?20250128213902"></a></p>
+<p>Syrian Civil War map - Date unknown - Ermanarich, CC BY-SA 4.0 <a
+href="https://creativecommons.org/licenses/by-sa/4.0"
+class="uri">https://creativecommons.org/licenses/by-sa/4.0</a>, via
+Wikimedia Commons</p>
+
 
 ### Israel and Syria
 
