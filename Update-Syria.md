@@ -10,7 +10,14 @@ Its mandate did not include anything relating to probing the Oct. 7 failure, rat
 >  Out of the 130 page report, all but around 20 pages are being made public.
 
 -   The battle between ‘Greater Israel’ and "Neo-Ottomanism" in Syria: As Israel escalates its warnings about Turkiye’s hegemonic ambitions and military influence in Syria, a once-strategic partnership is unraveling into a deep rivalry that could reshape the region <https://thecradle.co/articles/the-battle-between-greater-israel-and-neo-ottomanism-in-syria> by Mohamad Hasan Sweidan - The Cradle - Mar 20, 2025
- 
 
+
+The President of Russia sent a message to Head of the Syrian State Ahmed al-Sharaa <http://en.kremlin.ru/events/president/news/76489> - Mar 20, 2025
+ 
+> Vladimir Putin sent a message to Head of the Syrian State Ahmed al-Sharaa, expressing support for the efforts made to stabilise the situation in the country as soon as possible in the name of ensuring its sovereignty, independence, unity, and territorial integrity
+> 
+> The President reiterated Russia's continued willingness to develop practical cooperation with the Syrian authorities across the entire spectrum of bilateral relations in order to further strengthen the traditionally friendly ties between Russia and Syria.
+>\
+test
 
 
