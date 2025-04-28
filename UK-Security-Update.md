@@ -18,7 +18,7 @@ Leaks reveal that the increasingly violent and repressive Palestinian Authority 
 
 Kit Klarenberg
 
-MAY 11, 2023
+MAY 11, 2023. - Archive <https://archive.ph/uYWih>
 
 
 
