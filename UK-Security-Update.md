@@ -3,6 +3,13 @@
 
 Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <https://thecradle.co/articles/sights-set-on-somaliland-the-threat-of-a-total-us-uk-israeli-takeover> by Kit Klarenberg - The Cradle - Apr 2, 2025 - Archive <https://archive.ph/etNZM>
 
+
+#### Aktis 
+
+Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of Corrupt Foreigners in Somaliland <https://somalilandchronicle.com/2019/04/23/expert-fallacy-the-implosion-of-aktis-strategy-and-the-unmitigated-risk-of-corrupt-foreigners-in-somaliland/> - Apr 23, 2023
+
+
+
 #### Adam Smith International (ASI)
 
 Adam Smith International (ASI) <https://adamsmithinternational.com/>
