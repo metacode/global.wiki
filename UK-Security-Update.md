@@ -37,6 +37,13 @@ Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of C
 
 <https://www.albanyassociates.com/>
 
+> Using communications to solve complex problems in challenging environments.
+
+
+Albany works with people and communities in some of the toughest places in the world.
+
+We provide advice and training for governments, civil society organisations, and key leaders, tailored specifically to local circumstances and culture.
+
 #### Adam Smith International (ASI)
 
 Adam Smith International (ASI) <https://adamsmithinternational.com/>
