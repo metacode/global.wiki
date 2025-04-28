@@ -1,4 +1,15 @@
 
+### Jordan
+
+Docs reveal how British intelligence controls Jordan’s media
+UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <
+
+
+Kit Klarenberg
+
+JUN 5, 2023
+
+
 ### Palestine
 
 The UK's secret control of Palestinian security forces
