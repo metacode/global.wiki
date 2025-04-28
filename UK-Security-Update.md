@@ -14,6 +14,8 @@ Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of C
 
 Adam Smith International (ASI) <https://adamsmithinternational.com/>
 
+> We are Adam Smith International, a global advisory company that works locally to transform lives by making economies stronger, societies more stable, and governments more effective.
+
 
 #### Group 4 Securitas (G4S)
 
