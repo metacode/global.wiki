@@ -8,7 +8,7 @@ UK - Foreign, Commonwealth and Development Office: Somaliland (Somalia) Programm
 
 #### Aktis 
 
-Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of Corrupt Foreigners in Somaliland <https://somalilandchronicle.com/2019/04/23/expert-fallacy-the-implosion-of-aktis-strategy-and-the-unmitigated-risk-of-corrupt-foreigners-in-somaliland/> - Apr 23, 2023
+Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of Corrupt Foreigners in Somaliland <https://somalilandchronicle.com/2019/04/23/expert-fallacy-the-implosion-of-aktis-strategy-and-the-unmitigated-risk-of-corrupt-foreigners-in-somaliland/> - Apr 23, 2023 - Archive <https://archive.ph/rkNwM>
 
 
 
