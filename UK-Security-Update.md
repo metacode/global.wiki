@@ -1,7 +1,7 @@
 
 ### Somaliland
 
-Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <https://thecradle.co/articles/sights-set-on-somaliland-the-threat-of-a-total-us-uk-israeli-takeover> by Kit Klarenberg - The Cradle - Apr 2, 2025
+Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <https://thecradle.co/articles/sights-set-on-somaliland-the-threat-of-a-total-us-uk-israeli-takeover> by Kit Klarenberg - The Cradle - Apr 2, 2025 - Archive <https://archive.ph/etNZM>
 
 
 
