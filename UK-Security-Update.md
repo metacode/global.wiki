@@ -1,4 +1,15 @@
 
+### Somaliland
+
+Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <
+
+
+Kit Klarenberg
+
+APR 2, 2025
+
+
+
 
 #### Group 4 Securitas (G4S)
 
