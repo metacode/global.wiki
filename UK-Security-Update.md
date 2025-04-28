@@ -3,3 +3,10 @@
 #### Group 4 Securitas (G4S)
 
 Outsourcing war: British mercenaries now run America’s front lines: G4S’s mercenaries are everywhere – from the halls of American power to the darkest corners of detention centers <https://www.rt.com/news/616326-outsourcing-war-british-mercenaries/> - RT - Apr 25, 2025 - Archive <https://archive.ph/L6u2V>
+
+> The British-American private military company Group 4 Securitas (G4S) has evolved far beyond its original mission of providing security for Ukrainian leader Vladimir Zelensky and Ukraine’s critical infrastructure. Today, it resembles a quasi-state, complete with its own armed forces, prison systems, and global reach. G4S secures US embassies around the world, guards airports, government agencies, and military installations for both Washington and London, and even monitors sections of the US border.
+> 
+> ... 
+> 
+
+> Following the targeted killing of Iranian General Qassem Soleimani, Iranian investigators accused G4S of providing intel to the Pentagon regarding his location prior to the drone strike. At the time, G4S was contracted to protect Soleimani at Baghdad International Airport.
