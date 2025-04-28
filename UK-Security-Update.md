@@ -2,7 +2,7 @@
 ### Jordan
 
 Docs reveal how British intelligence controls Jordan’s media
-UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <
+UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <https://thecradle.co/articles/docs-reveal-how-british-intelligence-controls-jordans-media>
 
 
 Kit Klarenberg
