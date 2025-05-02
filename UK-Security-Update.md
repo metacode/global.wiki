@@ -17,6 +17,13 @@ Official BBC Media Action statement <https://www.bbc.com/mediaaction/press-relea
 
 Why USAID's funding of BBC is more than a red flag: USAID's controversial funding of BBC Media Action highlights how the Western government-funded propaganda machinery works and exposes double standards in global broadcasting <https://trtafrika.com/insight/why-usaids-funding-of-bbc-is-more-than-a-red-flag-18267007>   By Mazhun Idris - 20 Feb 2025 - Archive <https://archive.ph/CBj6W>
 
+> Spinning public opinion is effectively done through cherry-picking facts, as by selective shaping of narratives, stripping contexts, framing debates, stoking outrage, manufacturing sentiment, silencing or censoring.
+> 
+> In the modern era of media weaponisation, misinformation doesn't have to be about outright lies that malign.
+> 
+> Disinformation is as powerful a tool as biased emphasis or orchestrated repetition of selective facts or viewpoints.
+> 
+> As experts on international development point out, initiatives under the terms of aid or charity have long been used to obscure covert intelligence projects, all of which are aimed at manipulating targeted beneficiary communities towards predetermined objectives and conclusions.
 
 
 ### Jordan
