@@ -6,7 +6,9 @@ In 1975, the Foreign Officeâ€™s secret cold war propaganda unit, the Inform
 Though the IRD was shut down in 1977, Pilgerâ€™s file was transferred to its successor organisation, the Special Production Unit (SPU), and the Foreign Office continued to track his movements over the following years.
 
 
+#### USAID funding of BBC Media Action
 
+Why USAID's funding of BBC is more than a red flag: USAID's controversial funding of BBC Media Action highlights how the Western government-funded propaganda machinery works and exposes double standards in global broadcasting <https://trtafrika.com/insight/why-usaids-funding-of-bbc-is-more-than-a-red-flag-18267007>
 
 
 
