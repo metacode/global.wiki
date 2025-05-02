@@ -7,6 +7,12 @@ The UK government covertly plotted to discredit John Pilger: The legendary forei
 
 #### USAID funding of BBC Media Action
 
+Official BBC Media Action statement <https://www.bbc.com/mediaaction/press-release/4-feb-25> - 4 Feb 2025: 
+
+> Like many international development organisations, BBC Media Action has been affected by the temporary pause in US government funding, which amounts to about 8% of our income in 2023-24. We’re doing everything we can to minimise the impact on our partners and the people we serve.
+> 
+> As the BBC’s international charity, we are completely separate from BBC News, and wholly reliant on our donors and supporters to carry out our work.
+
 Why USAID's funding of BBC is more than a red flag: USAID's controversial funding of BBC Media Action highlights how the Western government-funded propaganda machinery works and exposes double standards in global broadcasting <https://trtafrika.com/insight/why-usaids-funding-of-bbc-is-more-than-a-red-flag-18267007>  - Archive <https://archive.ph/CBj6W>
 
 
