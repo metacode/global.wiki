@@ -2,8 +2,7 @@
 
 The UK government covertly plotted to discredit John Pilger: The legendary foreign correspondent who has died at the age of 84 was monitored and targeted by a covert British propaganda unit, declassified files show <https://www.declassifieduk.org/the-uk-government-covertly-plotted-to-discredit-john-pilger/> by John McEvoy - 8 January 2024
 
-In 1975, the Foreign Officeâ€™s secret cold war propaganda unit, the Information Research Department (IRD), opened a file on Pilger. 
-Though the IRD was shut down in 1977, Pilgerâ€™s file was transferred to its successor organisation, the Special Production Unit (SPU), and the Foreign Office continued to track his movements over the following years.
+> In 1975, the Foreign Office's secret cold war propaganda unit, the Information Research Department (IRD), opened a file on Pilger. Though the IRD was shut down in 1977, Pilger's file was transferred to its successor organisation, the Special Production Unit (SPU), and the Foreign Office continued to track his movements over the following years.
 
 
 #### USAID funding of BBC Media Action
