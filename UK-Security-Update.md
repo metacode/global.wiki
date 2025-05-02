@@ -1,3 +1,21 @@
+### Kong's College 
+
+
+Sweden’s Peace Research Institute: SIPRI’s Ongoing Decay from Peace to Mainstream Military Security – Its New Director
+Naturally, nobody cares about that fraud in today’s Sweden
+https://www.globalresearch.ca/sipri-decay-peace-mainstream-military-security/5884571
+By Jan Oberg
+Global Research, April 16, 2025
+Transnational Foundation & Jan Oberg
+Haggag holds only a master’s degree in War Studies from King’s College, London, 
+
+Emmanuel (Manos) Karagiannis
+
+<https://www.uom.gr/en/makara>
+
+<https://idis.gr/en/emmanuel-manos-karagiannis/>
+
+
 ### Information Warfare, Disinformation, Propaganda
 
 #### Gaza
