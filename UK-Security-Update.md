@@ -4,6 +4,11 @@
 
 ‘National Scandal’: The BBC's Gaza Cover-up - Britain’s ‘public service broadcaster’ is keeping the public in the dark about UK support for Israel’s assault on Gaza, new research finds <https://www.declassifieduk.org/national-scandal-the-bbcs-gaza-cover-up/> by Mark Curtis - Jan 15, 2025 - Declassified UK - Archive <https://archive.ph/77zr9>
 
+
+> There are no headlines about the possible use of UK arms by Israel in Gaza, or any directly reflecting the repeated calls by groups such as Human Rights Watch and Amnesty International, to halt all UK arms exports and military assistance to Israel.
+> 
+> The prominent legal action <https://www.middleeasteye.net/news/israel-palestine-legal-centre-prosecute-uk-complicity-war-crimes> against the government for arming Israel brought by the International Centre of Justice for Palestinians (ICJP), the Global Legal Action Network and Al-Haq, has been ignored by the BBC. Declassified could find no BBC written coverage of this at all.
+
 #### John Pilger
 
 The UK government covertly plotted to discredit John Pilger: The legendary foreign correspondent who has died at the age of 84 was monitored and targeted by a covert British propaganda unit, declassified files show <https://www.declassifieduk.org/the-uk-government-covertly-plotted-to-discredit-john-pilger/> by John McEvoy - 8 January 2024
