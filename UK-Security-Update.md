@@ -7,7 +7,10 @@
 
 > There are no headlines about the possible use of UK arms by Israel in Gaza, or any directly reflecting the repeated calls by groups such as Human Rights Watch and Amnesty International, to halt all UK arms exports and military assistance to Israel.
 > 
-> The prominent legal action (<https://www.middleeasteye.net/news/israel-palestine-legal-centre-prosecute-uk-complicity-war-crimes>) against the government for arming Israel brought by the International Centre of Justice for Palestinians (ICJP), the Global Legal Action Network and Al-Haq, has been ignored by the BBC. Declassified could find no BBC written coverage of this at all.
+> The prominent legal action against the government for arming Israel brought by the International Centre of Justice for Palestinians (ICJP), the Global Legal Action Network and Al-Haq, has been ignored by the BBC. Declassified could find no BBC written coverage of this at all.
+
+
+Israel-Palestine war: Legal centre seeks to prosecute UK for Israeli 'war crimes' complicity - International Centre of Justice for Palestinians, co-chaired by Conservative MP, says Britain aiding path to war crimes in Gaza <https://www.middleeasteye.net/news/israel-palestine-legal-centre-prosecute-uk-complicity-war-crimes> 
 
 #### John Pilger
 
