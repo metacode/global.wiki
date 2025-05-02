@@ -8,7 +8,7 @@ Though the IRD was shut down in 1977, Pilgerâ€™s file was transferred to it
 
 #### USAID funding of BBC Media Action
 
-Why USAID's funding of BBC is more than a red flag: USAID's controversial funding of BBC Media Action highlights how the Western government-funded propaganda machinery works and exposes double standards in global broadcasting <https://trtafrika.com/insight/why-usaids-funding-of-bbc-is-more-than-a-red-flag-18267007>
+Why USAID's funding of BBC is more than a red flag: USAID's controversial funding of BBC Media Action highlights how the Western government-funded propaganda machinery works and exposes double standards in global broadcasting <https://trtafrika.com/insight/why-usaids-funding-of-bbc-is-more-than-a-red-flag-18267007>  - Archive <https://archive.ph/CBj6W>
 
 
 
