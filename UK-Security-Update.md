@@ -16,7 +16,7 @@ SIPRI’s ongoing decay from peace to mainstream military security – its new d
 
 Emmanuel Karagiannis, Reader in International Security, King’s College London <https://www.kcl.ac.uk/people/karagiannis-dr-emmanuel>
 
-Frequently asked by Greek media to comment on international affairs. His uncontroversial, consistently pro-western stance has impressed me. It seems the concept of 'western imperialism' has passed him by. One popular radio personality here introduced him recently with something along the line: "the British establishment trust him to teach their students". 
+Frequently asked by Greek media to comment on international affairs. His uncontroversial, consistently pro-western stance has puzzled me. It seems the concept of 'western imperialism' has passed him by. One popular radio personality here introduced him recently with something along the line: "the British establishment trust him to teach their students". Of course they do.
 
 ### Information Warfare, Disinformation, Propaganda
 
@@ -62,14 +62,13 @@ Why USAID's funding of BBC is more than a red flag: USAID's controversial fundin
 
 ### Jordan
 
-Docs reveal how British intelligence controls Jordan’s media
-UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <https://thecradle.co/articles/docs-reveal-how-british-intelligence-controls-jordans-media>
+Docs reveal how British intelligence controls Jordan’s media: UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <https://thecradle.co/articles/docs-reveal-how-british-intelligence-controls-jordans-media> by Kit Klarenberg - The Cradle - Jun 5, 2023
 
-
-Kit Klarenberg
-
-JUN 5, 2023
-
+> These papers show that under the aegis of countering ISIS propaganda, London sought to install operatives within Jordan’s Strategic Communications Unit (JSU) – a Jordanian entity "composed of representatives from a variety of different GoJ departments and institutions, which of course includes the RHC (royal court), but also the Ministry of Information, Jordanian Armed Forces, Ministry of Interior and the Public Security Directorate."
+> 
+> These operatives would create a dedicated “covert newsroom” to publish a relentless flow of “unattributable” multimedia content extolling “patriotic national narratives” and anti-extremist messaging. This output would then be amplified, whether wittingly or unwittingly, by local and regional news outlets.
+> 
+> British intelligence cutout [Albany Associates](https://www.albanyassociates.com/) submitted a detailed pitch for the half a million pound project, which London was keen to complete by the end of the 2016/17 financial year.
 
 ### Palestine
 
@@ -96,14 +95,9 @@ Expert Fallacy – The Implosion of Aktis Strategy and the Unmitigated Risk of C
 
 #### Albany Associates
 
-<https://www.albanyassociates.com/>
+Albany Associates <https://www.albanyassociates.com/> - Official site
 
-> Using communications to solve complex problems in challenging environments.
-
-
-Albany works with people and communities in some of the toughest places in the world.
-
-We provide advice and training for governments, civil society organisations, and key leaders, tailored specifically to local circumstances and culture.
+Involved both in Somaliland and Jordan.
 
 #### Adam Smith International (ASI)
 
