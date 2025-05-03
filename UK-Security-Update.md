@@ -84,7 +84,7 @@ The UK's secret control of Palestinian security forces: Leaks reveal that the in
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54493011181/in/dateposted-public/" title="The Horn of Africa-The Cradle"><img src="https://live.staticflickr.com/65535/54493011181_d52361ba90.jpg" width="500" height="473" alt="The Horn of Africa-The Cradle"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-Image source: The Cradle
+
 
 Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <https://thecradle.co/articles/sights-set-on-somaliland-the-threat-of-a-total-us-uk-israeli-takeover> by Kit Klarenberg - The Cradle - Apr 2, 2025 - Archive <https://archive.ph/etNZM>
 
