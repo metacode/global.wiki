@@ -72,15 +72,13 @@ Docs reveal how British intelligence controls Jordan’s media: UK contractors s
 
 ### Palestine
 
-The UK's secret control of Palestinian security forces
-Leaks reveal that the increasingly violent and repressive Palestinian Authority security forces have been trained by British government-affiliated contractors with US money <https://thecradle.co/articles/the-uks-secret-control-of-palestinian-security-forces>
+The UK's secret control of Palestinian security forces: Leaks reveal that the increasingly violent and repressive Palestinian Authority security forces have been trained by British government-affiliated contractors with US money <https://thecradle.co/articles/the-uks-secret-control-of-palestinian-security-forces> by Kit Klarenberg - The Cradle - May 11, 2023 - Archive <https://archive.ph/uYWih>  
 
-
-Kit Klarenberg
-
-MAY 11, 2023. - Archive <https://archive.ph/uYWih>
-
-
+> Other leaked files demonstrate that the training and services provided by __Adam Smith International__ to the PA Security Forces are distinctly British in character.
+> 
+> A self-professed “highlight” of this support has been the establishment of a “Palestinian Officers Academy” styled on Sandhurst military school, where the British Army’s elite class [are trained](https://web.archive.org/web/20090517135949/http:/www.army.mod.uk/join/selection/officer.aspx). Adam Smith International boasts that it drafted the “business case” for the Academy, cleared “design and development plans” with the Security Forces and Interior Ministry, and secured “a multi-million-pound budget” for its launch and operation.
+> 
+> Students at the Academy receive a nine-month-long “practical leadership curriculum” with “over 1,700 lesson plans” in English and Arabic, overseen by 12 international and 30 Palestinian staffers. Adam Smith International also advised the PA’s military training director “on how to strengthen the design and delivery of training” across the Security Forces, advising on “course design, delivery methodology, organizational structure, as well various training-related operational matters, such as resourcing, course coordination and management of training infrastructure.”
 
 ### Somaliland
 
@@ -103,7 +101,7 @@ Involved both in Somaliland and Jordan.
 
 Adam Smith International (ASI) <https://adamsmithinternational.com/>
 
-> We are Adam Smith International, a global advisory company that works locally to transform lives by making economies stronger, societies more stable, and governments more effective.
+Involved both in Somaliland and Palestine.
 
 
 #### Group 4 Securitas (G4S)
