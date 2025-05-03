@@ -1,4 +1,4 @@
-### Kong's College 
+### King's College London
 
 
 Sweden’s Peace Research Institute: SIPRI’s Ongoing Decay from Peace to Mainstream Military Security – Its New Director
@@ -8,6 +8,15 @@ By Jan Oberg
 Global Research, April 16, 2025
 Transnational Foundation & Jan Oberg
 Haggag holds only a master’s degree in War Studies from King’s College, London, 
+
+
+> To continue the decay and get even further away from anything called peace, SIPRI has just appointed a new director. His name is Karim Haggag, and you can read about this Egyptian career diplomat and his role at the The American University in Cairo here – a servant, one can safely assume, of US military interests with close relations to hawkish people like Madeleine Albright and Sandy Berger of the [Albright Stonebridge Group](https://en.wikipedia.org/wiki/Albright_Stonebridge_Group) – that, by the way, goes unmentioned in SIPRI’s official announcement about him [here](https://www.sipri.org/media/press-release/2025/sipri-appoints-new-director).
+> 
+> In case you want to know more about Madeleine Albright, she served as Bill Clinton’s Secretary of State, masterminded the fake negotiation at Rambouillet about Kosovo with the NATO bombings that followed and thought, as she stated it, it was acceptable to kill half a million Iraqi women and children by the US economic sanctions.
+> 
+> Haggag holds only a master’s degree in War Studies from King’s College, London, and has served as a career diplomat most of his life, in Washington. [Here is his official CV at the American University Cairo](https://www.aucegypt.edu/fac/karim-haggag) – which indicates two selected publications ten years ago and his academic interests in “security.” Nothing indicates any knowledge, experience or interest in the academic discipline of peace and conflict research.
+> 
+> In short, surely the right mainstream man for the former peace research institute SIPRI, in the year 2025.
 
 Emmanuel (Manos) Karagiannis
 
