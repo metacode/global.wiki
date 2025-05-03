@@ -82,7 +82,8 @@ The UK's secret control of Palestinian security forces: Leaks reveal that the in
 
 ### Somaliland
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54493011181/in/dateposted-public/" title="The Horn of Africa-The Cradle"><img src="https://live.staticflickr.com/65535/54493011181_d52361ba90.jpg" width="500" height="473" alt="The Horn of Africa-The Cradle"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54493011181/in/dateposted-public/" title="The Horn of Africa-The Cradle"><img src="https://live.staticflickr.com/65535/54493011181_d52361ba90.jpg" width="500" height="473" alt="The Horn of Africa-The Cradle"/></a>
+<script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 
 
