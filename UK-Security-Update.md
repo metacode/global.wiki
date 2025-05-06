@@ -1,7 +1,10 @@
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54343159529/in/dateposted-public/" title="Italian Neorealism"><img src="https://live.staticflickr.com/65535/54343159529_b73f255187.jpg" width="500" height="500" alt="Italian Neorealism"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+Version 8.1: Tue, May 6, 2025
 
+The links here will eventually be merged with out previous efforts in a pdf document hopefully:
 
 ### King's College London
+
+People associated with King's College London, who have clearly western globalist positions and views.
 
 #### Karim Haggag
 
@@ -19,9 +22,28 @@ SIPRI’s ongoing decay from peace to mainstream military security – its new d
 
 Emmanuel Karagiannis, Reader in International Security, King’s College London <https://www.kcl.ac.uk/people/karagiannis-dr-emmanuel>
 
-Frequently asked by Greek media to comment on international affairs. His uncontroversial, consistently pro-western stance has puzzled me. It seems the concept of 'western imperialism' has passed him by. One popular radio personality here introduced him recently with something along the line: "the British establishment trust him to teach their students". Of course they do.
+Frequently asked by Greek media to comment on international affairs. He has a consistent pro-western stance lacking critical spirit. It seems the concept of 'western imperialism' has passed him by. One popular radio personality here introduced him recently with something along the line: "the British establishment trust him to teach their students". Of course they do.
+
+Karagiannis holds two PhDs, the first in Theology and Religious Studies and the second in post-Soviet Politics. Here is an excerpt of a recent [interview of retired Greek diplomat Vasilios Bornovas](#bornovas-2025b) about Ukraine (Google translation): 
+
+> I must point out here that Autocephaly led to conflicts within the flock, to the violent seizure of church property by the Ukrainian police, to the expulsion of priests and archpriests, and to the emergence of a new Church that was apparently created to serve multiple roles:
+> 
+> The efforts to promote and consolidate this new Church were largely supported by USAID through the organization of numerous events, rental of advertising banners, and radio and television time.
+
+
+This the kind of issue Karagiannis avoids. Here is another example involving [Zionism and foreign policy](#llm-river). Foreign policy justified in terms of a sacred text? 
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54077400331/in/dateposted-public" title="Netanyahu and his map of &quot;The New Middle East&quot;"><img src="https://live.staticflickr.com/65535/54077400331_c94af66e88_w.jpg" width="384" height="400" alt="Netanyahu and his map of &quot;The New Middle East&quot;"/></a>
+<script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<p>Netanyahu Shows Map of ‘New Middle East’—Without Palestine—to UN
+General Assembly - Source: commondreams.org</p>
+
+To be fair to Karagiannis, Greek journalists are not well educated or informed so their questioning reflects that, but then it is his responsibility to take the lead and show the extent of the issues involved.
+
+------------------------------
 
 ### Information Warfare, Disinformation, Propaganda
+
 
 #### Gaza
 
@@ -34,12 +56,6 @@ Frequently asked by Greek media to comment on international affairs. His uncontr
 
 
 Israel-Palestine war: Legal centre seeks to prosecute UK for Israeli 'war crimes' complicity - International Centre of Justice for Palestinians, co-chaired by Conservative MP, says Britain aiding path to war crimes in Gaza <https://www.middleeasteye.net/news/israel-palestine-legal-centre-prosecute-uk-complicity-war-crimes> - 14 Oct 2023 - Archive <https://archive.ph/BW3Rz>
-
-#### John Pilger
-
-The UK government covertly plotted to discredit John Pilger: The legendary foreign correspondent who has died at the age of 84 was monitored and targeted by a covert British propaganda unit, declassified files show <https://www.declassifieduk.org/the-uk-government-covertly-plotted-to-discredit-john-pilger/> by John McEvoy - 8 January 2024
-
-> In 1975, the Foreign Office's secret cold war propaganda unit, the Information Research Department (IRD), opened a file on Pilger. Though the IRD was shut down in 1977, Pilger's file was transferred to its successor organisation, the Special Production Unit (SPU), and the Foreign Office continued to track his movements over the following years.
 
 
 #### USAID funding of BBC Media Action
@@ -63,7 +79,37 @@ Why USAID's funding of BBC is more than a red flag: USAID's controversial fundin
 > As experts on international development point out, initiatives under the terms of aid or charity have long been used to obscure covert intelligence projects, all of which are aimed at manipulating targeted beneficiary communities towards predetermined objectives and conclusions.
 
 
-### Jordan
+------------------------
+
+### Harassment of Journalists and Academics
+
+#### John Pilger
+
+The UK government covertly plotted to discredit John Pilger: The legendary foreign correspondent who has died at the age of 84 was monitored and targeted by a covert British propaganda unit, declassified files show <https://www.declassifieduk.org/the-uk-government-covertly-plotted-to-discredit-john-pilger/> by John McEvoy - 8 January 2024
+
+> In 1975, the Foreign Office's secret cold war propaganda unit, the Information Research Department (IRD), opened a file on Pilger. Though the IRD was shut down in 1977, Pilger's file was transferred to its successor organisation, the Special Production Unit (SPU), and the Foreign Office continued to track his movements over the following years.
+
+#### Richard Sakwa
+
+British intel sought to silence West’s top Russia academic, leaks reveal <https://thegrayzone.com/2025/04/01/british-intel-top-russia-academic-leaks/> by Kit Klarenberg - The Grayzone - April 1, 2025 - Archive: <https://archive.ph/CipLa>
+
+> Leaked emails reviewed by The Grayzone reveal a high-level British intelligence plot to smear and silence British political scientists such as Richard Sakwa, who is widely regarded as one of the English-speaking world’s foremost authorities on Russia.
+> 
+> In a March 2022 email entitled “Russians in our Universities,” British military intelligence officer and former senior NATO advisor Chris Donnelly accused Sakwa of being a Russian “fellow traveller” who’d been “gradually breaking cover,” insisting the professor was “far too well-informed about Russian strategy to be called just ‘a useful idiot.’” Another email reveals Donnelly fantasizing about publicly exposing the Sakwa for being “funded by Russian entities” – a claim the professor strenuously denies.
+
+#### Kit Klarenberg
+
+
+British police detain journalist Kit Klarenberg, interrogate him about The Grayzone <https://thegrayzone.com/2023/05/30/journalist-kit-klarenberg-british-police-interrogated-grayzone/> by Max Blumenthal - The Grayzone - May 30, 2023 - Archive: <https://archive.ph/enEWd>
+
+UK police detain journalist Kit Klarenberg over 'political views': The Cradle contributor was questioned for five hours by counter-terrorism police over his journalistic work and political opinions <https://thecradle.co/articles-id/267> - The Cradle - May 31, 2023 - Archive: <https://archive.ph/CK7Rx>
+
+
+--------------------------
+
+### Countries of Operation
+
+#### Jordan
 
 Docs reveal how British intelligence controls Jordan’s media: UK contractors sought to create a covert newsroom to strategically flood Jordan's mainstream and social media with a stream of self-serving propaganda <https://thecradle.co/articles/docs-reveal-how-british-intelligence-controls-jordans-media> by Kit Klarenberg - The Cradle - Jun 5, 2023
 
@@ -73,7 +119,7 @@ Docs reveal how British intelligence controls Jordan’s media: UK contractors s
 > 
 > British intelligence cutout [Albany Associates](https://www.albanyassociates.com/) submitted a detailed pitch for the half a million pound project, which London was keen to complete by the end of the 2016/17 financial year.
 
-### Palestine
+#### Palestine
 
 The UK's secret control of Palestinian security forces: Leaks reveal that the increasingly violent and repressive Palestinian Authority security forces have been trained by British government-affiliated contractors with US money <https://thecradle.co/articles/the-uks-secret-control-of-palestinian-security-forces> by Kit Klarenberg - The Cradle - May 11, 2023 - Archive <https://archive.ph/uYWih>  
 
@@ -83,12 +129,12 @@ The UK's secret control of Palestinian security forces: Leaks reveal that the in
 > 
 > Students at the Academy receive a nine-month-long “practical leadership curriculum” with “over 1,700 lesson plans” in English and Arabic, overseen by 12 international and 30 Palestinian staffers. Adam Smith International also advised the PA’s military training director “on how to strengthen the design and delivery of training” across the Security Forces, advising on “course design, delivery methodology, organizational structure, as well various training-related operational matters, such as resourcing, course coordination and management of training infrastructure.”
 
-### Somaliland
+#### Somaliland
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/200719521@N08/54493011181/in/dateposted-public/" title="The Horn of Africa-The Cradle"><img src="https://live.staticflickr.com/65535/54493011181_d52361ba90.jpg" width="500" height="473" alt="The Horn of Africa-The Cradle"/></a>
 <script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-
+Image source: The Cradle
 
 Sights set on Somaliland: The threat of a total US–UK–Israeli takeover: As Tel Aviv and Washington quietly court Somaliland as a destination for Gaza’s displaced, this British-controlled enclave on the Red Sea emerges as both a strategic imperial launchpad and a potential open-air prison for Palestinians – armed, trained, and surveilled by London <https://thecradle.co/articles/sights-set-on-somaliland-the-threat-of-a-total-us-uk-israeli-takeover> by Kit Klarenberg - The Cradle - Apr 2, 2025 - Archive <https://archive.ph/etNZM>
 
@@ -123,3 +169,26 @@ Outsourcing war: British mercenaries now run America’s front lines: G4S’s me
 > ... 
 > 
 > Following the targeted killing of Iranian General Qassem Soleimani, Iranian investigators accused G4S of providing intel to the Pentagon regarding his location prior to the drone strike. At the time, G4S was contracted to protect Soleimani at Baghdad International Airport.
+
+-------------------------
+
+### Additional Resources and Notes
+
+<p><a name="bornovas-2025b">Bornovas Interview - Part 2</a>
+<a
+href="https://hellasjournal.com/2025/02/o-presvis-e-t-vasileios-bornovas-presvis-tis-elladas-sto-kievo-apokleistika-ki-ef-olis-tis-ylis-sti-hellas-journal-stin-triti-epeteio-tou-polemou-stin-oukrania-v-meros/"
+class="uri">https://hellasjournal.com/2025/02/o-presvis-e-t-vasileios-bornovas-presvis-tis-elladas-sto-kievo-apokleistika-ki-ef-olis-tis-ylis-sti-hellas-journal-stin-triti-epeteio-tou-polemou-stin-oukrania-v-meros/</a>
+- Archive <a href="https://archive.ph/FE4Go"
+class="uri">https://archive.ph/FE4Go</a></p>
+
+Very important interview in which a seasoned diplomat criticizes aspects of Greek foreign policy, and his account what is going on in Ukraine goes against the MSM narrative.
+
+
+<p><a name="llm-river">LLM: From the River to the River</a>
+<https://metagora.blogspot.com/2024/12/llm-from-river-to-river.html> - Our modest effort to shed some light on the issue.</p>
+
+-------------------------
+
+Started:  Tue, May 6, 2025
+
+[About Metagora](https://metagora.blogspot.com/2023/10/about-metagora.html)
