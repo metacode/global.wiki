@@ -1,6 +1,5 @@
 # Syria Update
 
-Israel pursues political, military goals by building divisive corridors in Gaza: Palestinians say corridors deepen Israeli occupation, change historical nature of Gaza Strip <https://www.aa.com.tr/en/middle-east/israel-pursues-political-military-goals-by-building-divisive-corridors-in-gaza/3332743> by Husnu Nedim - Anadolou - Sep 17, 2024 - Archive <https://archive.ph/HwTmE>
 
 This is the (dis) disambiguation page ?
 
