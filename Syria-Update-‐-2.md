@@ -20,6 +20,8 @@
 
 <a name="">()</a>
 <https://dawnmena.org/lifting-sanctions-can-supercharge-syrias-liberal-economic-opening/>
+Lifting Sanctions Can Supercharge Syria's Liberal Economic Opening
+Sophie Fullerton and  Rena Netjes - May 21, 2025
 
 <a name="">()</a>
 Daher, J. and Mehchy, Z. (2025). Syria’s Economic Transition: From Kleptocracy to Islamic Neoliberalism in a War-Torn Economy (PeaceRep Policy Brief). PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh - PDF 20 Pages 
