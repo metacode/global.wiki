@@ -37,6 +37,7 @@ Soaring sea freight prices and a favorable tax regime gave the owner of the worl
 Determinants and Prospects of China’s Influence in Post-Assad Syria <https://epc.ae/en/details/scenario/determinants-and-prospects-of-china-s-influence-in-post-assad-syria> China Research Unit - 5 Feb 2025
 
 Advertising
-<https://theallianceshipping.com/shipping-cargo-from-china-to-syria-syrian-arab-republic/>
 
+-   <https://theallianceshipping.com/shipping-cargo-from-china-to-syria-syrian-arab-republic/>
+-   <https://www.sino-shipping.com/shipping-from-china-to-syria/>
 
