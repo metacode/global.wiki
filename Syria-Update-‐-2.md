@@ -19,6 +19,7 @@
 <a name="">()</a>
 
 What Does the Easing of Sanctions Mean for Syria? <https://russiancouncil.ru/en/analytics-and-comments/analytics/what-does-the-easing-of-sanctions-mean-for-syria/> by Alexey Khlebnikov - June 9, 2025
+Ph.D. in Political studies, Middle East expert and Russian foreign policy analyst, MA Global Public Policy, Hubert H. Humphrey School of Public Affairs, University of Minnesota
 
 Free market economy in Syria: We’ve seen this failure before
 The model the new regime seeks to implement, is a standard international recipe which includes tax cuts for corporations, and privatization of public assets <https://peoplesdispatch.org/2025/05/21/free-market-economy-in-syria-weve-seen-this-failure-before/> by Mohammad Khansa - May 21, 2025 
