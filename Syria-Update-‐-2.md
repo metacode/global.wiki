@@ -14,10 +14,16 @@
 
 
 <a name="">()</a>
-<a name="">()</a>
+
+
+
+
 <a name="">()</a>
 
 
+<a name="">()</a>
+Daher, J. and Mehchy, Z. (2025). Syria’s Economic Transition: From Kleptocracy to Islamic Neoliberalism in a War-Torn Economy (PeaceRep Policy Brief). PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh
+<https://peacerep.org/publication/syrias-economic-transition/>
 
 
 
