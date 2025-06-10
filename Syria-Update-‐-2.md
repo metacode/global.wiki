@@ -14,9 +14,13 @@
 
 
 <a name="">()</a>
+<a name="">()</a>
+<a name="">()</a>
+<a name="">()</a>
 
 
-
+Free market economy in Syria: We’ve seen this failure before
+The model the new regime seeks to implement, is a standard international recipe which includes tax cuts for corporations, and privatization of public assets <https://peoplesdispatch.org/2025/05/21/free-market-economy-in-syria-weve-seen-this-failure-before/> by Mohammad Khansa - May 21, 2025 
 
 <a name="">()</a>
 <https://dawnmena.org/lifting-sanctions-can-supercharge-syrias-liberal-economic-opening/>
