@@ -32,8 +32,7 @@ Daher, J. and Mehchy, Z. (2025). Syria’s Economic Transition: From Kleptocracy
 <https://peacerep.org/publication/syrias-economic-transition/>
 
 Who is Rodolphe Saadé, the billionaire who purchased France's leading news channel?
-Soaring sea freight prices and a favorable tax regime gave the owner of the world's third-largest shipping company, CMA CGM, the means to build a media group at lightning speed <
-By Jean-Michel Bezat and Sophie Fay
+Soaring sea freight prices and a favorable tax regime gave the owner of the world's third-largest shipping company, CMA CGM, the means to build a media group at lightning speed <https://archive.ph/XqXu0> By Jean-Michel Bezat and Sophie Fay
 
 Advertising
 <https://theallianceshipping.com/shipping-cargo-from-china-to-syria-syrian-arab-republic/>
