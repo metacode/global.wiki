@@ -11,3 +11,14 @@
 
 -    https://www.washingtonpost.com/world/2024/05/17/gaza-israel-netzarim-corridor-war-hamas/0
 -   https://conquer-and-divide.btselem.org/map-en.html
+
+
+<a name="">()</a>
+<a name="">()</a>
+<a name="">()</a>
+
+
+
+
+
+
