@@ -7,6 +7,20 @@
 Samir Kassir Foundation funded in part by 
 Germany's Federal Ministry for Economic Cooperation and Development and the Kingdom of the Netherlands
 
+What did the Israeli govt intend by leaking the Nagel Committee report? https://www.dailysabah.com/opinion/op-ed/what-did-the-israeli-govt-intend-by-leaking-the-nagel-committee-report 
+by Haydar Oruç
+ Jan 10, 2025 
+
+[What is Israel's David's Corridor plan to 'partition' Syria?](https://www.newarab.com/news/what-israels-davids-corridor-plan-partition-syria) Some fear that Israel intends to take control of Syria's eastern border and establish a land connection with Kurdish separatists in the north of the country. [The New Arab Staff](https://www.newarab.com/taxonomy/term/69133)
+28 February, 2025
+Last Update
+01 March, 2025 08:39 AM
+
+
+[]()
+[]()
+[]()
+
 
 <a name="">()</a>
 <a name="">()</a>
