@@ -3,6 +3,7 @@
 #### Corridors in Israel
 
 -  https://reliefweb.int/report/occupied-palestinian-territory/pauses-corridors-and-safe-zones-gaza-rhetoric-vs-reality
+-  https://www.theguardian.com/world/2025/jun/26/israel-closes-the-most-direct-route-for-aid-to-palestinians-in-gaza
 -  
 
 #### China
