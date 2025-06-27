@@ -1,5 +1,11 @@
 ### Syria Update - 2
 
+#### Corridors in Israel
+
+-  https://reliefweb.int/report/occupied-palestinian-territory/pauses-corridors-and-safe-zones-gaza-rhetoric-vs-reality
+-  
+
+#### China
 
 -   https://chinaglobalsouth.com/analysis/china-syria-post-assad-economic-ties/
 -   https://www.washingtoninstitute.org/policy-analysis/curbing-chinas-influence-new-syrian-government
