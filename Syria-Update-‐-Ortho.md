@@ -2,7 +2,9 @@
 
 Gaza Humanitarian Foundation
 
-
+-   <
+https://www.ekathimerini.com/politics/foreign-policy/1273337/fringe-jihadist-group-claims-responsibility-for-greek-orthodox-church-suicide-bombing-in-damascus/>
+-   <https://en.m.wikipedia.org/wiki/Mar_Elias_Church_attack>
 
 Security Council Press Statement on Terrorist Attack in Syria - SC/16103 <https://press.un.org/en/2025/sc16103.doc.htm> - 26 June 2025
 
