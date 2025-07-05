@@ -1,4 +1,24 @@
-### Syria Update - 2
+# Syria Update - Corridor and Ortho
+
+This is the (dis) disambiguation page ?
+
+
+Türkiye denounces Tel Aviv’s plans to create the “Great Israel” ... in the Middle East, when it perpetrates an extermination of the population in the Gaza Strip and attacks Lebanon and Syria  <https://www.plenglish.com/news/2024/10/21/turkiye-denounces-tel-avivs-plans-to-create-the-great-israel/> Prensa Latina - Oct 21, 2024 - Archive <https://archive.ph/hXMZc>
+
+Syrian Power Struggle: Turkiye and ‘Israel’ Clash Over 'David's Corridor' Plan <https://www.alestiklal.net/en/article/syrian-power-struggle-turkiye-and-israel-clash-over-david-s-corridor-plan> Al-Estiklal Newspaper - Jan 2025 - Archive <https://archive.ph/TtUf8>
+
+Partition of Syria, the 'David Corridor'… What’s Really at Stake? <https://thisisbeirut.com.lb/articles/1309527/partition-of-syria-the-david-corridor-whats-really-at-stake> by  Élie-Joe Kamel - This is Beirut - Mar 4, 2025 - Archive <https://archive.ph/Ypuhz>
+
+Mentioned in above article: David Rigoulet-Roze - Associate Research Fellow, IRIS
+
+The French Institute for International and Strategic Affairs (IRIS) <https://www.iris-france.org/en/>    an association recognized as being of public utility, is one of the leading French think tanks specializing in geopolitical and strategic issues. It is unique in combining a research center with an educational institution that offers degree programs through its school, IRIS Sup’. This model contributes to its national and international appeal. The IRIS is structured around four main areas of activity: research, publishing, event organization, and training.
+ 
+
+
+The Abraham Peace Corridor: A strategic path to Middle East stability, cooperation - The Abraham Peace Corridor would enhance regional and global security and peace through trade and commerce, all within the framework of the Abraham Accords <https://www.jpost.com/opinion/article-848298> Opinion piece by Veysi Dag - Apr 1, 2025 - Archive <https://archive.ph/Loq3o>
+
+
+------
 
 #### Corridors in Israel
 
