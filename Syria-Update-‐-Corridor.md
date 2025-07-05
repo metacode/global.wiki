@@ -6,16 +6,6 @@
 -  https://www.theguardian.com/world/2025/jun/26/israel-closes-the-most-direct-route-for-aid-to-palestinians-in-gaza
 -  https://www.nbcnews.com/world/middle-east/no-safe-place-left-gaza-israels-humanitarian-zones-shrink-rcna202523
 
-#### China
-
--   https://chinaglobalsouth.com/analysis/china-syria-post-assad-economic-ties/
--   https://www.washingtoninstitute.org/policy-analysis/curbing-chinas-influence-new-syrian-government
--   https://www.mfa.gov.cn/eng/xw/zwbd/202503/t20250327_11583088.html
--   https://www.atlanticcouncil.org/blogs/menasource/syria-assad-hts-china-future/
--   https://www.securitycouncilreport.org/whatsinblue/2025/06/syria-briefing-and-consultations-13.php
--   https://www.eurasiantimes.com/chinas-syrian-challenge-navigating-syrias/
--   
-
 
 
 [Al-Modon](https://lebanon.mom-gmr.org/en/media/detail/outlet/al-modon-1/) 
