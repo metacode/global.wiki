@@ -11,3 +11,5 @@
 -   https://www.eurasiantimes.com/chinas-syrian-challenge-navigating-syrias/
 -   
 
+Determinants and Prospects of China’s Influence in Post-Assad Syria <https://epc.ae/en/details/scenario/determinants-and-prospects-of-china-s-influence-in-post-assad-syria> China Research Unit - 5 Feb 2025
+
