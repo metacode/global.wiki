@@ -1,6 +1,7 @@
 # Syria Update - Corridor and Ortho
 
-This is the (dis) disambiguation page ?
+ 
+## Disambiguation of David's Corridor
 
 
 Türkiye denounces Tel Aviv’s plans to create the “Great Israel” ... in the Middle East, when it perpetrates an extermination of the population in the Gaza Strip and attacks Lebanon and Syria  <https://www.plenglish.com/news/2024/10/21/turkiye-denounces-tel-avivs-plans-to-create-the-great-israel/> Prensa Latina - Oct 21, 2024 - Archive <https://archive.ph/hXMZc>
